@@ -1,0 +1,13 @@
+The idea that one can remain completely anonymous while video chatting is a concept that often attracts many people to the scene who have unorthodox agendas. This is why it is crucial for social networking websites to establish a quality team of moderators in order to preserve the safety of their users.
+
+Imagine that you are using a free video chat service and you want to get randomly matched with someone to talk to - the last thing you would want to happen is somebody appearing on your monitor doing something utterly inappropriate. It's not necessary to specify examples, but surely you have an idea of what the degenerates of the online world are capable of doing while using live video chat. These scenarios are never fun for the innocent party and it is never acceptable to let this type of behavior become overlooked.
+
+So, what steps can be taken in order to avoid finding yourself in these kinds of situations? Well, the most important thing you can do is to find a video chat website that promotes community safety by employing a well-qualified group of moderators. Most services will usually specify whether or not they do this, but the best way to know if you can attribute a positive atmosphere to a website is to consider the feedback of its user base. Feel free to perform a search on any websites you are thinking about registering with - more often than not you will be able to find reviews of these communities as well as a host of other information that could prove to be useful to you.
+
+Moreover, it never hurts to 'scope out' the scene. Simply registering with a video chat service doesn't mean you are committing to it - you can sign up and play around with the website's features to see if you're comfortable with the security that it has to offer.
+
+If you ever find yourself in a situation that you believe is condoning inappropriate behavior, it is important that you address it by reporting the problem to the administrators who run the website. Also, if you are concerned with the well-being of other users, you should consider writing a review or some other form of feedback that others can read about. This will contribute to the process of weeding out poorly-managed webcam chat services.
+
+A safe, risk-free environment is the key to enjoying the time you spend on the Internet. You should never settle for less when it comes to your personal security and privacy, so make sure you do your research before socializing online via video chat!
+
+If you are interested in finding a well-moderated **[free video chat website](https://www.paltalk.com/people/webapp/index.wmt)**, it is highly recommended that you check out [http://www.paltalk.com](http://www.paltalk.com). 
