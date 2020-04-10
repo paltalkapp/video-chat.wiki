@@ -13,4 +13,4 @@ Nowadays, there are countless free video chat rooms that you can utilize for par
 * Before creating your profile on any website, just spend some time to go through its terms and conditions. Also, reading user reviews is advisable.
 On the whole, using free video chat websites may be proved an ultimate experience, if you make most of them in a smart manner by bearing above mentioned things in mind. 
 
-The author is an experienced Content writer and publisher on the topics related to **[free video chat](https://www.paltalk.com/)** and **[meet new friends online](https://www.paltalk.com/people/webapp/index.wmt)**.
+The author is an experienced Content writer and publisher on the topics related to **[free video chat online](https://www.paltalk.com/)** and **[meet new friends online to chat with them](https://www.paltalk.com/people/webapp/index.wmt)**.
