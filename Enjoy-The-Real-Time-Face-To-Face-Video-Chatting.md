@@ -1,0 +1,15 @@
+Video chats have become the latest modes of communication and indeed what a mode of communication it has now become! It has forever revolutionized the meaning of chatting and what technology can do in this arena. Chatting by video and video sharing has brought the family closer, the one which was scattered wide and away by globalization. Now, at the click of a button, one can video chat with someone sitting miles and continents away in different time zones. In fact, a grandparent couple became quite popular, thanks to their innovation and willingness to do chats with their young grandparents sitting in the US.
+
+With face chatting, video chatting has become more convenient simple and cheap. In fact, you can now make video calls free up to 4 people with family and co-workers. In fact, Paltalk is constantly innovating to bring about quality supplements and bug fixes and has enabled a new type of communication absolutely possible.
+
+One can now do video sharing, thousands of them at one go, watch videos with the contacts while you're chatting with them. You can also have a quick and free video chat session with a friend or a contact by simply sharing a link.
+
+The other features include a full screen mode option, by which you can see your friends online as if you were sitting face to face with them during the **[live webcam chat](https://www.paltalk.com/)**. The free flow also has an instant messaging facility which allows you to indulge in live chat system and makes it perfect for you even if you don't have a mike or want to remain hidden from the webcam.
+
+To ensure a consistent fan following and popularity, they have also launched themselves on the Facebook. This social media site will make them popular in the category of video chatting and ensure that there is a massive fan following. This way you could meet people for free and you could end up sharing precious moments with random people and become friends.
+
+There is also a Username and Password and an individual Login is provided to each of the users. This is completely free and offers a step by step tutorial to ensure people learn to do video chats easily and for free. If someone forgets their username or password, then the system would retrieve it for them for free.
+
+Video chatting, without any expensive software and for free easing communications across continents, countries and breaking down barriers has meant people are connected on the go. For a civilization completely globalized and at a fast pace, this comes as a boon for parents separate from their children, from loved ones separated by distance and also, global managers managing work from places worldwide.
+
+So, what are you waiting for? Just log in and enjoy the **[real-time face-to-face video chatting](https://www.paltalk.com/)**. This enables long-term relationships being managed well and smoothly and enjoying a rich experience. These chats have enabled a new meaning for relationships in this technical and mechanical age so just log on and enjoy.
