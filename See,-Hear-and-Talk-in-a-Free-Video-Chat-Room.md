@@ -1,0 +1,11 @@
+In the days of yore when talking over the internet was first introduced, a tedious process was needed to set up your computer before getting on with the joys of chatting and messaging. When I say tedious, it pretty much meant downloading of some proprietary software coupled with a user registration process in which one tends to display creative writing skills. Once done, you click all the necessary buttons and await the first ding of an invitation to chat.
+
+In this current day and age, software downloads are pretty much a thing of the past as the browser is no longer just a tool to view pages at websites. It has taken on characteristics of an application, enabling its users to actively interact with others via numerous methods.
+
+Free video chat room is easily accessible via a browser. No software download is normally required and users have the option to join as guest chatters hassle-free. It's like trying on a pair of shoes in the store. If they fit, then only do you commit to them. Else they go back on the shelf, similarly with all these free chat services. There are even disposable video chat rooms for short term use. You start a chat room and dispose of it once done.
+
+In the event you are a new user and are not yet brave enough to show your face to the world, you can still join a free video chat room minus a web camera. You are able to see others, hear them and chat with them, all via a web page. At some point in the future, if you progress to install a webcam, you can then broadcast streaming video and audio to the rest of the world or just a selected few. Note that streaming video and audio doesn't necessarily have to be real-time as you can do the similar with pre-recorded versions. The making of a great alibi for the perfect crime story is food for thought.
+
+The option for user registration allows you more access and greater control of your own chat room. This is more suited for those who want to host and manage their own chat rooms, screening users before admitting them and kicking out those who don't behave themselves.
+
+Smith is writing for many websites, He enjoys writing on wide range of topics such as **[free video chat rooms](https://www.paltalk.com/g2/webapp/groups/GroupsPage.wmt)** and **[Free video chat](https://www.paltalk.com/)**. You may visit for more details.
